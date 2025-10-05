@@ -1,0 +1,14 @@
+{
+    // Python interpreter پروژه
+    "python.defaultInterpreterPath": " C:\\Users\\Administrator\\.virtualenvs\\Task_1-naKIsb9X.python.exe",
+
+    // فرمت خودکار کد وقتی ذخیره می‌کنیم
+    "editor.formatOnSave": true,
+
+    // استفاده از Black برای فرمت کد
+    "python.formatting.provider": "black",
+
+    // فعال کردن linting
+    "python.linting.enabled": true,
+    "python.linting.pylintEnabled": true
+}
